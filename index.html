@@ -4,6 +4,7 @@
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Nirmal Choyal</title>
+  <meta name="claude:search" content="Personal portfolio website of a computer science student, with a dark theme, an interactive dot background, skills, two project cards, education, achievements, a YouTube channel and contact links.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
@@ -31,7 +32,7 @@
       Nirmal<br/><span class="dim">Choyal</span>
     </h1>
     <p class="hero-sub">
-      Building retrieval based systems, data driven applications, and automation tools using Python, SQL, and ML focused libraries.
+      Building multilingual voice interfaces, retrieval based systems and data driven applications using Python, SQL and ML focused libraries.
     </p>
     <div class="hero-cta">
       <a href="#projects" class="btn btn-white">View Projects</a>
@@ -47,7 +48,7 @@
     <div class="section-divider reveal"></div>
     <div class="about-card reveal">
       <p>
-        Computer Science student at Woxsen University with hands on experience in Python development, data analysis and automation. I have worked with Pandas, NumPy, and scikit-learn for data processing and analysis, and built projects in retrieval based systems, recommendation analysis. My current focus is Advanced RAG Applications.
+        Computer Science student at Woxsen University with hands on experience in Python development, data analysis and automation. I have worked with Pandas, NumPy, and scikit-learn for data processing and analysis, and built projects in retrieval based systems, recommendation analysis. My current focus is speech AI for Indian languages and advanced RAG applications.
       </p>
     </div>
   </section>
@@ -85,7 +86,6 @@
           <span class="skill-tag">Embeddings</span>
           <span class="skill-tag">VectorDB</span>
           <span class="skill-tag">Sentence Transformers</span>
-          <span class="skill-tag">LLM Fine-tuning</span>
         </div>
       </div>
 
@@ -108,44 +108,36 @@
     <div class="section-divider reveal"></div>
     <div class="projects-grid reveal">
 
-      <!-- DOCKNOWS -->
+      <!-- SWAR-SETU -->
+      <a href="https://swar-setu-frontend.vercel.app/" target="_blank" class="project-card">
+        <div class="project-card-bg">
+          <img src="swar-setu.png" alt="Swar-Setu voice widget asking for consent in Hindi on a mock e-Shram form">
+        </div>
+        <div class="project-card-content">
+          <p class="project-category">Speech AI / Accessibility</p>
+          <h3 class="project-name">Swar-Setu — Voice Layer for Government Forms</h3>
+          <p class="project-desc">One-script-tag voice widget that fills a 10-field mock e-Shram form by voice in Hindi, Telugu and Tamil, with spoken read-back before submit.</p>
+          <div class="project-stack-tags">
+            <span class="project-stack-tag">Python</span>
+            <span class="project-stack-tag">FastAPI</span>
+            <span class="project-stack-tag">Speech-to-Text</span>
+            <span class="project-stack-tag">Text-to-Speech</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- DOCMIND -->
       <a href="https://github.com/Neogenxx/DocMind" target="_blank" class="project-card">
         <div class="project-card-bg" style="background: linear-gradient(160deg, #0f0f18 0%, #09090d 100%);">
-            <!-- Image of the project (e.g. a screenshot of the RAG system in action) -->
         </div>
         <div class="project-card-content">
           <p class="project-category">Generative AI / RAG</p>
-          <h3 class="project-name">DOCKNOWS</h3>
-          <p class="project-desc">Retrieval-based system for querying PDF documents with hybrid search, reranking, and citation control.</p>
+          <h3 class="project-name">DocMind — RAG</h3>
+          <p class="project-desc">Question answering over PDFs with hybrid search, cross-encoder re-ranking and citation checks. Ragas: 0.87 faithfulness, 0.90 answer relevancy on 20 QA pairs.</p>
           <div class="project-stack-tags">
-          </div>
-        </div>
-      </a>
-
-      <!-- AIMA -->
-      <a href="https://github.com/Neogenxx/AIMA" target="_blank" class="project-card">
-        <div class="project-card-bg" style="background: linear-gradient(160deg, #0d1f0d 0%, #061006 100%);">
-              <!-- Image of the project (e.g. a screenshot of the inventory dashboard or a diagram of the system architecture) -->
-        </div>
-        <div class="project-card-content">
-          <p class="project-category">Automation / Backend</p>
-          <h3 class="project-name">AIMA — Inventory<br/>Management Agent</h3>
-          <p class="project-desc">Inventory management tool with demand-based restocking logic and dashboard reporting.</p>
-          <div class="project-stack-tags">
-          </div>
-        </div>
-      </a>
-
-      <!-- Netflix Recommendation System -->
-      <a href="https://github.com/Neogenxx/NetflixRec" target="_blank" class="project-card">
-        <div class="project-card-bg" style="background: linear-gradient(160deg, #1c0f06 0%, #0e0804 100%);">
-        <!-- Image of the project (e.g. a heatmap of user-item interactions or a graph showing recommendation performance) -->
-        </div>
-        <div class="project-card-content">
-          <p class="project-category">Data Science / Recommender Systems</p>
-          <h3 class="project-name">Netflix Prize Recommender System</h3>
-          <p class="project-desc">Exploratory analysis of 100M+ ratings to study user behavior, sparsity, and recommendation patterns.</p>
-          <div class="project-stack-tags">
+            <span class="project-stack-tag">ChromaDB</span>
+            <span class="project-stack-tag">LLaMA-3</span>
+            <span class="project-stack-tag">Ragas</span>
           </div>
         </div>
       </a>
@@ -182,6 +174,19 @@
         <p class="ach-event">WoxHack</p>
       </div>
     </div>
+  </section>
+
+  <!-- ── EXTRACURRICULAR ── -->
+  <section id="extracurricular">
+    <h2 class="section-title reveal">Extracurricular</h2>
+    <div class="section-divider reveal"></div>
+
+    <a href="https://www.youtube.com/@NeoTechBuild" target="_blank" class="ach-card reveal" style="text-decoration:none;color:inherit;">
+      <div>
+        <p class="ach-label">YouTube channel where I upload videos on AI and coding</p>
+        <p class="ach-event">NeoTech</p>
+      </div>
+    </a>
   </section>
 
   <!-- ── CONTACT ── -->
